@@ -1,0 +1,107 @@
+import turtle as t
+
+t.speed(0)
+
+def plot_star(length):
+    t.rt(72)
+    t.fd(length)
+    for i in range(2):
+        t.lt(72)
+        t.fd(length)
+        t.rt(144)
+        t.fd(length)
+        t.lt(72)
+        t.fd(length)
+        t.rt(144)
+        t.fd(length)
+    t.lt(72)
+    t.fd(length)
+    
+def plot_rentangle(length, width):
+    t.fd(length)
+    t.lt(90)
+    t.fd(width)
+    t.lt(90)
+    t.fd(length)
+    t.lt(90)
+    t.fd(width)
+    
+# flag canvas
+white_rent_len = 400
+white_rent_wid = 260
+
+# left-upper corner
+blue_rent_len = 150
+blue_rent_wid = 140
+
+# red short stripe
+stripe_short_len = 250
+stripe_short_wid = 20
+
+# red long stripe
+stripe_long_len = 400
+stripe_long_wid =20
+
+
+# 1. plot white canvas
+plot_rentangle(white_rent_len, white_rent_wid)
+
+# 2. plot blue corner
+# adjusting pen position
+t.bk(120)
+t.lt(90)
+# color define
+t.pencolor("blue")
+t.fillcolor("blue")
+# 
+t.begin_fill()
+plot_rentangle(blue_rent_len, blue_rent_wid)
+t.end_fill()
+
+# 3. plot white stars (3)
+t.bk(50)
+t.lt(90)
+for x in range(3):
+    t.fillcolor("white")
+    t.pencolor("white")
+    t.begin_fill()
+    t.pu()
+    t.fd(30)
+    t.pd()
+    plot_star(10)
+    t.end_fill()
+
+##
+long_stripe_begin = 80
+scale = 40
+counter1 = 0;
+for i in range(3):
+    t.pencolor("black")
+    t.pu()
+    t.goto(0,long_stripe_begin-counter1*scale)
+    t.pd()
+    t.setheading(360)
+
+    t.fillcolor("red")
+    t.begin_fill()
+    plot_rentangle(stripe_long_len,stripe_long_wid)
+    t.end_fill()
+    
+    counter1+=1
+    
+short_stripe_x_begin = 150
+short_stripe_y_begin = 240
+counter2 = 0
+for i in range(4):
+    t.pencolor("black")
+    t.pu()
+    t.goto(short_stripe_x_begin, short_stripe_y_begin-counter2*scale)
+    t.pd()
+    t.setheading(360)
+
+    t.fillcolor("red")
+    t.begin_fill()
+    plot_rentangle(stripe_short_len,stripe_short_wid)
+    t.end_fill()
+    
+    counter2+=1

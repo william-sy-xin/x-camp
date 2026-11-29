@@ -1,0 +1,65 @@
+import turtle as t
+
+
+# Send the initial pen position to the center of canvas
+t.pu()
+t.goto(0,200) 
+t.pd()
+
+
+def q1_1_plot_3_oclock():
+    t.write(12)
+    t.pu()
+    t.circle(-200, extent = 30)
+    t.pd()
+    counter = 1
+    for c in range(11):
+        t.write(counter)
+        t.pu()
+        t.circle(-200, extent = 30)
+        t.pd()
+        counter+=1
+    t.pu()
+    t.goto(0,0)
+    t.pd()
+    t.fd(130)
+    t.bk(130)
+    t.lt(90)
+    t.fd(180)
+
+
+q1_1_plot_3_oclock()
+
+
+t.reset()
+
+t.pu()
+t.goto(0,200) 
+t.pd()
+
+def q1_2_plot_clock_v2_3oclock():
+    t.write(12)
+    t.pu()
+    t.circle(-200, extent = 30)
+    t.pd()
+    counter = 1
+    for c in range(11):
+        t.write(counter)
+        t.pu()
+        t.circle(-200, extent = 30)
+        t.pd()
+        counter+=1
+    t.pu()
+    t.goto(0,0)
+    t.pd()
+    t.lt(90)
+    time_hour = t.numinput("what hour is it?","enter what hour :")
+    time_hour = int(time_hour)
+    t.rt(30 * time_hour)
+
+    t.fd(130)
+    t.bk(130)
+    t.setheading(90)
+    t.fd(180)
+q1_2_plot_clock_v2_3oclock()
+

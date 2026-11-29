@@ -1,0 +1,63 @@
+import turtle as t
+
+distance = 25
+t.speed(0)
+def up():
+    t.speed(0)
+    t.seth(90)
+
+    t.fd(distance)
+
+def down():
+    t.speed(0)
+
+    t.seth(270)
+
+    t.fd(distance)
+
+def left():
+    t.speed(0)
+
+    t.seth(180)
+
+    t.fd(distance)
+
+def right():
+    t.speed(0)
+
+    t.seth(0)
+
+    t.fd(distance)
+
+def flower():
+    t.speed(0)
+
+    t.seth(0)
+
+    for i in range(5):
+        t.pencolor("red")
+        t.fillcolor("yellow")
+        t.begin_fill()
+        t.circle(20)
+        t.lt(72)
+        t.end_fill()
+        
+def create_flower():
+    t.speed(0)
+    flower()
+
+t.onkeypress(up, 'w')
+
+t.onkeypress(down, 's')
+
+t.onkeypress(left, 'a')
+
+t.onkeypress(right, 'd')
+
+t.onkeypress(create_flower, 'e')
+
+t.onkeypress(t.pu, 'Up')
+
+t.onkeypress(t.pd, 'Down')
+
+t.listen()

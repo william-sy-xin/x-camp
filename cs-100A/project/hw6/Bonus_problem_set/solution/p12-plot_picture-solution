@@ -1,0 +1,7 @@
+import turtle as t
+t.speed(0)
+for x in range(8):
+    t.lt(45)
+    for j in range (4):
+        t.fd(50)
+        t.lt(90)

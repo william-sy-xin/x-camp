@@ -1,0 +1,4 @@
+import turtle as t
+for x in range(1,60):
+    t.fd(x*5)
+    t.lt(90)

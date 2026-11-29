@@ -1,0 +1,2 @@
+Draw a square of your choice. For each click, if it's within the square, print out "yes"; print out "no" otherwise.
+Note that we are essentially making a "button"!

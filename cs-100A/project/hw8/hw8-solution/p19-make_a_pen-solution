@@ -1,0 +1,8 @@
+import turtle as t
+t.speed(0)
+s = t.Screen()
+
+def plot_pen(x,y):
+    t.goto(x,y)
+
+s.onclick(plot_pen)
